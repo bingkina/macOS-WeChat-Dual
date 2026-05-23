@@ -1,4 +1,4 @@
-# macOS WeChat Dual
+# macOS 微信双开
 
 在 macOS 上实现微信双开的工具脚本。
 
